@@ -1,0 +1,74 @@
+/*
+*/
+/* 
+    Created on : ٠٩‏/٠٥‏/٢٠٢٦, ١٠:١٣:٠٣ م
+    Author     : raghad haniya 220221528
+*/
+
+.root {
+
+    -fx-font-family: "Arial";
+}
+
+.sidebar {
+
+    -fx-background-color: #1e1e2f;
+
+    -fx-padding: 20;
+}
+
+.logo {
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 24px;
+
+    -fx-font-weight: bold;
+}
+
+.section-label {
+
+    -fx-text-fill: #bbbbbb;
+
+    -fx-font-size: 13px;
+}
+
+.input {
+
+    -fx-background-radius: 10;
+
+    -fx-padding: 8;
+}
+
+.btn-primary {
+
+    -fx-background-color: #4CAF50;
+
+    -fx-text-fill: white;
+}
+
+.btn-secondary {
+
+    -fx-background-color: #607D8B;
+
+    -fx-text-fill: white;
+}
+
+.btn-success {
+
+    -fx-background-color: #2196F3;
+
+    -fx-text-fill: white;
+}
+
+.btn-danger {
+
+    -fx-background-color: #F44336;
+
+    -fx-text-fill: white;
+}
+
+.custom-table {
+
+    -fx-padding: 20;
+}

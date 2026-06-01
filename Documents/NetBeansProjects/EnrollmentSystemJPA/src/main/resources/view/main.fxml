@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600.0"
+            prefWidth="900.0"
+            stylesheets="@../styles/EnrollmentStyle.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.EnrollmentController">
+
+    <!-- LEFT SIDE -->
+
+    <left>
+
+        <VBox spacing="15"
+              prefWidth="300"
+              styleClass="sidebar">
+
+            <Label text="Enrollment System"
+                   styleClass="logo"/>
+
+            <Separator/>
+
+            
+            
+            <Label text="STUDENT ID"
+                   styleClass="section-label"/>
+
+            <TextField fx:id="studentIdField"
+                       promptText="Enter student id"
+                       styleClass="input"/>
+
+            
+            
+            <Label text="COURSE ID"
+                   styleClass="section-label"/>
+
+            <TextField fx:id="courseIdField"
+                       promptText="Enter course id"
+                       styleClass="input"/>
+
+            
+            
+            <Label text="ENROLLMENT DATE"
+                   styleClass="section-label"/>
+
+            <DatePicker fx:id="enrollmentDate"
+                        styleClass="input"/>
+
+            
+            
+            <Separator/>
+
+            <Label text="ACTIONS"
+                   styleClass="section-label"/>
+
+            
+            
+            <HBox spacing="10">
+
+                <Button text="View"
+                        onAction="#viewHandle"
+                        styleClass="btn-secondary"/>
+
+                <Button text="Add"
+                        onAction="#addHandle"
+                        styleClass="btn-primary"/>
+
+                <Button text="Update"
+                        onAction="#updateHandle"
+                        styleClass="btn-success"/>
+
+                <Button text="Delete"
+                        onAction="#deleteHandle"
+                        styleClass="btn-danger"/>
+
+            </HBox>
+
+        </VBox>
+
+    </left>
+
+    
+    
+    <!-- CENTER -->
+
+    <center>
+
+        <StackPane styleClass="content">
+
+            <TableView fx:id="table"
+                       styleClass="custom-table">
+
+                <columns>
+
+                    <TableColumn fx:id="enrollmentIdTC"
+                                 text="ENROLLMENT ID"
+                                 prefWidth="150"/>
+
+                    <TableColumn fx:id="studentIdTC"
+                                 text="STUDENT ID"
+                                 prefWidth="150"/>
+
+                    <TableColumn fx:id="courseIdTC"
+                                 text="COURSE ID"
+                                 prefWidth="150"/>
+
+                    <TableColumn fx:id="enrollmentDateTC"
+                                 text="DATE"
+                                 prefWidth="200"/>
+
+                </columns>
+
+            </TableView>
+
+        </StackPane>
+
+    </center>
+
+</BorderPane>
