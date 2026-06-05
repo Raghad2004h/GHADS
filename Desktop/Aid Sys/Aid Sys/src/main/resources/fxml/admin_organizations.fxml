@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aidmanagement.controller.AdminOrganizationController"
+            styleClass="screen-root">
+    <top>
+        <VBox>
+            <MenuBar fx:id="menuBar"/>
+            <HBox spacing="10" styleClass="toolbar">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Button text="Back to Dashboard" onAction="#goBack"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <SplitPane dividerPositions="0.55">
+            <VBox spacing="8">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Label text="Organizations" styleClass="section-label"/>
+                <TableView fx:id="table" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                        <TableColumn fx:id="colName" text="Name" prefWidth="150"/>
+                        <TableColumn fx:id="colType" text="Type" prefWidth="80"/>
+                        <TableColumn fx:id="colContact" text="Contact" prefWidth="180"/>
+                    </columns>
+                </TableView>
+            </VBox>
+            <VBox spacing="8">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Label text="Organization Form" styleClass="section-label"/>
+                <GridPane hgap="8" vgap="8">
+                    <Label text="Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <TextField fx:id="nameField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                    <Label text="Type:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <ComboBox fx:id="typeCombo" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                    <Label text="Contact:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <TextField fx:id="contactField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                </GridPane>
+                <HBox spacing="8">
+                    <Button text="Create" onAction="#handleCreate" styleClass="primary-button"/>
+                    <Button text="Update" onAction="#handleUpdate"/>
+                    <Button text="Delete" onAction="#handleDelete"/>
+                    <Button text="Reset" onAction="#handleReset"/>
+                </HBox>
+            </VBox>
+        </SplitPane>
+    </center>
+</BorderPane>

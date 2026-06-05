@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aidmanagement.controller.CoordinatorAidController"
+            styleClass="screen-root">
+    <top>
+        <VBox>
+            <MenuBar fx:id="menuBar"/>
+            <HBox spacing="10" styleClass="toolbar" alignment="CENTER_LEFT">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Button text="Back to Dashboard" onAction="#goBack"/>
+                <CheckBox fx:id="highVulnerabilityFirstCheck" text="HIGH vulnerability first"/>
+                <CheckBox fx:id="notYetServedCheck" text="Not yet served by any organization"/>
+                <Button text="Search Families" onAction="#searchFamilies" styleClass="primary-button"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="10">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+            <Label text="Select Family for Aid Distribution" styleClass="section-label"/>
+            <TableView fx:id="familyTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colName" text="Household" prefWidth="200"/>
+                    <TableColumn fx:id="colNationalId" text="National ID" prefWidth="150"/>
+                    <TableColumn fx:id="colVulnerability" text="Vulnerability" prefWidth="120"/>
+                </columns>
+            </TableView>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Distribution Date:"/>
+                <DatePicker fx:id="distributionDatePicker"/>
+                <Button text="Record Distribution" onAction="#handleRecordDistribution" styleClass="primary-button"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

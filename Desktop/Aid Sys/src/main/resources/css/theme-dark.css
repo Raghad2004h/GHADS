@@ -1,0 +1,29 @@
+.screen-root {
+    -fx-background-color: #1e293b;
+}
+
+.label, .text, .menu, .menu-item, .check-box {
+    -fx-text-fill: #e2e8f0;
+}
+
+.toolbar {
+    -fx-background-color: #334155;
+}
+
+.menu-bar {
+    -fx-background-color: #0f172a;
+}
+
+.table-view {
+    -fx-background-color: #334155;
+    -fx-control-inner-background: #334155;
+}
+
+.text-field, .password-field, .combo-box-base, .date-picker {
+    -fx-background-color: #475569;
+    -fx-text-fill: #f8fafc;
+}
+
+.primary-button {
+    -fx-background-color: #3b82f6;
+}

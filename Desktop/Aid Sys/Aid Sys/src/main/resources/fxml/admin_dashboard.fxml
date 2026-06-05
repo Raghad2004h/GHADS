@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aidmanagement.controller.AdminDashboardController"
+            styleClass="screen-root">
+    <top>
+        <VBox>
+            <MenuBar fx:id="menuBar"/>
+            <HBox spacing="10" styleClass="toolbar">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Button text="Organizations" onAction="#openOrganizations"/>
+                <Button text="Users" onAction="#openUsers"/>
+                <Button text="Families" onAction="#openFamilies"/>
+                <Button text="Aid Distributions" onAction="#openAidView"/>
+                <Button text="Change Password" onAction="#openChangePassword"/>
+                <Button text="Logout" onAction="#handleLogout"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="15" alignment="CENTER_LEFT">
+            <padding><Insets top="30" right="30" bottom="30" left="30"/></padding>
+            <Label text="Admin Dashboard" styleClass="title-label"/>
+            <Label fx:id="lblOrganizations" text="Total Organizations: 0"/>
+            <Label fx:id="lblCoordinators" text="Total Coordinators: 0"/>
+            <Label fx:id="lblFamilies" text="Total Families Registered: 0"/>
+            <Label fx:id="lblServed" text="Total Families Served: 0"/>
+            <Label fx:id="lblNotServed" text="Total Families Not Yet Served: 0"/>
+        </VBox>
+    </center>
+</BorderPane>

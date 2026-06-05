@@ -1,0 +1,15 @@
+.screen-root {
+    -fx-background-color: #f4f6f8;
+}
+
+.label, .text, .menu, .menu-item {
+    -fx-text-fill: #1f2937;
+}
+
+.table-view {
+    -fx-background-color: white;
+}
+
+.text-field, .password-field, .combo-box-base, .date-picker {
+    -fx-background-color: white;
+}

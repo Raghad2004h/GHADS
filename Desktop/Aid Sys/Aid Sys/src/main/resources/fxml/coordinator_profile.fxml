@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.aidmanagement.controller.CoordinatorProfileController"
+      spacing="12" styleClass="screen-root">
+    <MenuBar fx:id="menuBar"/>
+    <HBox spacing="10" styleClass="toolbar">
+        <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+        <Button text="Back to Dashboard" onAction="#goBack"/>
+    </HBox>
+    <VBox spacing="12">
+        <padding><Insets top="20" right="30" bottom="20" left="30"/></padding>
+        <Label text="My Profile" styleClass="title-label"/>
+        <GridPane hgap="10" vgap="10">
+            <Label text="Username:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <Label fx:id="lblUsername" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Role:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Label fx:id="lblRole" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Label text="Organization:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <Label fx:id="lblOrganization" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <Label text="Full Name:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="fullNameField" GridPane.rowIndex="3" GridPane.columnIndex="1" prefWidth="300"/>
+            <Label text="Email:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextField fx:id="emailField" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        </GridPane>
+        <HBox spacing="10">
+            <Button text="Update" onAction="#handleUpdate" styleClass="primary-button"/>
+            <Button text="Reset" onAction="#handleReset"/>
+        </HBox>
+    </VBox>
+</VBox>

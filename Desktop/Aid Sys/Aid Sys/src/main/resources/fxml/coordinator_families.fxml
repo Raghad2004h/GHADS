@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.aidmanagement.controller.CoordinatorFamilyController"
+            styleClass="screen-root">
+    <top>
+        <VBox>
+            <MenuBar fx:id="menuBar"/>
+            <HBox spacing="10" styleClass="toolbar">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Button text="Back to Dashboard" onAction="#goBack"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <SplitPane dividerPositions="0.5">
+            <VBox spacing="8">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Label text="Registered Families" styleClass="section-label"/>
+                <TableView fx:id="table" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colName" text="Household" prefWidth="200"/>
+                        <TableColumn fx:id="colNationalId" text="National ID" prefWidth="150"/>
+                    </columns>
+                </TableView>
+            </VBox>
+            <VBox spacing="8">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+                <Label text="Register New Family" styleClass="section-label"/>
+                <GridPane hgap="8" vgap="8">
+                    <Label text="Household Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <TextField fx:id="householdNameField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                    <Label text="Phone:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <TextField fx:id="phoneField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                    <Label text="Location:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <TextField fx:id="locationField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                    <Label text="Family Size:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                    <TextField fx:id="familySizeField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                    <Label text="National ID:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                    <TextField fx:id="nationalIdField" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                    <Label text="Vulnerability:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                    <ComboBox fx:id="vulnerabilityCombo" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                    <Label text="Registration Date:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                    <DatePicker fx:id="registrationDatePicker" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+                </GridPane>
+                <HBox spacing="8">
+                    <Button text="Register" onAction="#handleRegister" styleClass="primary-button"/>
+                    <Button text="Reset" onAction="#handleReset"/>
+                </HBox>
+            </VBox>
+        </SplitPane>
+    </center>
+</BorderPane>
